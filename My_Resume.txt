@@ -1,0 +1,24 @@
+
+================================
+          MY RESUME
+================================
+
+Name: harshit singh
+
+Email: harshit123@gmail.com
+
+Mobile: 7880049360
+
+CAREER OBJECTIVE
+software developer
+
+EDUCATION
+b.teach
+
+TECHNICAL SKILLS
+java,python,htlml
+
+PROJECTS
+Careermind AI
+
+================================
